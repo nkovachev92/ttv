@@ -455,8 +455,6 @@ http://213.91.179.28:8000/play/a0at
 http://213.91.179.28:8000/play/a0ar
 #EXTINF:-1 tvg-id="maxsport4.bg" tvg-logo="https://epg.cloudns.org/tv/logos/maxsport4.png" group-title="Спортни канали",MAX Sport 4 HD
 http://213.91.179.28:8000/play/a05n
-#EXTINF:-1 tvg-id="novasport.bg" tvg-logo="https://epg.cloudns.org/tv/logos/novasport.png" group-title="Спортни канали",Nova Sport
-http://213.91.179.28:8000/play/a04a
 #EXTINF:-1 tvg-id="ring.bg" tvg-logo="https://epg.cloudns.org/tv/logos/ring.png" group-title="Спортни канали",RING HD
 http://213.91.179.28:8000/play/a06e
 #EXTINF:-1 tvg-id="bloombergtv.bg" tvg-logo="https://epg.cloudns.org/tv/logos/bloomberg.png" group-title="Политематични",Bloomberg TV Bulgaria
