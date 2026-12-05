@@ -385,6 +385,8 @@ http://0b9306d9.ottolok.net/iptv/QR666WDNUZR6ED/2162/index.m3u8
 http://0b9306d9.ottolok.net/iptv/QR666WDNUZR6ED/6264/index.m3u8
 #EXTINF:-1 group-title="XXX 3",Vixen HD
 http://0b9306d9.ottolok.net/iptv/QR666WDNUZR6ED/6265/index.m3u8
+#EXTINF:-1 tvg-logo="http://epg.one/img2/7736.png" group-title="XXX B",FAMILY SWAP
+http://france.ottcst.org:80/3V3GRDCO7O/XDQNB2GTDN/1578482
 #EXTINF:-1 group-title="XXX Pornbox",FAKE TAXI
 http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855776.ts
 #EXTINF:-1 group-title="XXX Pornbox",FAMILY SWAP XXX
