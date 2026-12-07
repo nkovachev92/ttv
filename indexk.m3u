@@ -313,6 +313,8 @@ http://212.102.38.45/live/test_extasy_hd_hevc/playlist.m3u8
 http://88.212.7.11/live/test_leo_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://epg.it999.ru/img/3218.png" group-title="XXX",RK TV
 http://212.102.38.45/live/test_realitykings_sd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="XXX B",DAUGHTER SWAP
+http://neorcqds.top:8080/8801768585429/da2380850624/73853
 #EXTINF:-1 group-title="XXX B",FAKE TAXI
 http://neorcqds.top:8080/8801768585429/da2380850624/73858
 #EXTINF:-1 tvg-logo="http://epg.one/img2/7736.png" group-title="XXX B",FAMILY SWAP
@@ -329,6 +331,8 @@ http://0b9306d9.ottolok.net/iptv/QR666WDNUZR6ED/12205/index.m3u8
 http://0b9306d9.ottolok.net/iptv/QR666WDNUZR6ED/6182/index.m3u8
 #EXTINF:-1 group-title="XXX C",Club Sweethearts HD
 http://0b9306d9.ottolok.net/iptv/QR666WDNUZR6ED/6186/index.m3u8
+#EXTINF:-1 group-title="XXX C",Cumlouder
+http://0b9306d9.ottolok.net/iptv/QR666WDNUZR6ED/6189/index.m3u8
 #EXTINF:-1 group-title="XXX C",Dancing Bear
 http://0b9306d9.ottolok.net/iptv/QR666WDNUZR6ED/12144/index.m3u8
 #EXTINF:-1 group-title="XXX C",Dane Jones
@@ -343,10 +347,14 @@ http://0b9306d9.ottolok.net/iptv/QR666WDNUZR6ED/12107/index.m3u8
 http://0b9306d9.ottolok.net/iptv/QR666WDNUZR6ED/2397/index.m3u8
 #EXTINF:-1 group-title="XXX C",Fake Taxi HD
 http://0b9306d9.ottolok.net/iptv/QR666WDNUZR6ED/6202/index.m3u8
+#EXTINF:-1 group-title="XXX C",Family Strokes
+http://0b9306d9.ottolok.net/iptv/QR666WDNUZR6ED/12156/index.m3u8
 #EXTINF:-1 group-title="XXX C",Family Swap
 http://0b9306d9.ottolok.net/iptv/QR666WDNUZR6ED/12155/index.m3u8
 #EXTINF:-1 group-title="XXX C",Leo TV HD
 http://0b9306d9.ottolok.net/iptv/QR666WDNUZR6ED/6272/index.m3u8
+#EXTINF:-1 group-title="XXX C",MYLF
+http://0b9306d9.ottolok.net/iptv/QR666WDNUZR6ED/6236/index.m3u8
 #EXTINF:-1 group-title="XXX C",Naughty America
 http://0b9306d9.ottolok.net/iptv/QR666WDNUZR6ED/6237/index.m3u8
 #EXTINF:-1 group-title="XXX C",Public Agent
@@ -355,6 +363,20 @@ http://0b9306d9.ottolok.net/iptv/QR666WDNUZR6ED/6246/index.m3u8
 http://0b9306d9.ottolok.net/iptv/QR666WDNUZR6ED/2162/index.m3u8
 #EXTINF:-1 group-title="XXX C",Vivid TV Europe
 http://0b9306d9.ottolok.net/iptv/QR666WDNUZR6ED/6264/index.m3u8
+#EXTINF:-1 group-title="XXX D",Daughter Swap
+http://31.43.191.125:8080/restream/restream/158538
+#EXTINF:-1 group-title="XXX D",Fake Taxi
+http://31.43.191.125:8080/restream/restream/158543
+#EXTINF:-1 group-title="XXX D",Mia Khalifa
+http://31.43.191.125:8080/restream/restream/158545
+#EXTINF:-1 group-title="XXX D",My Pervy Family
+http://31.43.191.125:8080/restream/restream/158564
+#EXTINF:-1 group-title="XXX D",Public Agent
+http://31.43.191.125:8080/restream/restream/158540
+#EXTINF:-1 group-title="XXX D",Reality Kings
+http://31.43.191.125:8080/restream/restream/158563
+#EXTINF:-1 group-title="XXX D",Vivid Red HD
+http://31.43.191.125:8080/restream/restream/158503
 #EXTINF:-1 tvg-id="cartoonnetwork.tv" tvg-logo="https://epg.cloudns.org/tv/logos/cartoonnetwork.png" group-title="Детски предавания",Cartoon Network
 http://78.108.251.7/Cartoon_Network/mono.m3u8
 #EXTINF:-1 tvg-id="cartoonito.bg" tvg-logo="https://epg.cloudns.org/tv/logos/cartoonito.png" group-title="Детски предавания",Cartoonito
