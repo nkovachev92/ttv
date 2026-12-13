@@ -417,6 +417,8 @@ http://78.108.251.7/Planeta_HD/mono.m3u8
 https://bss1.neterra.tv/thevoice/thevoice.m3u8
 #EXTINF:-1 tvg-id="amc.bg" tvg-logo="https://epg.cloudns.org/tv/logos/amc.png" group-title="За бавни мрежи",AMC
 http://213.91.179.28:8000/play/a0by
+#EXTINF:-1 tvg-id="balkanika.bg" tvg-logo="https://epg.cloudns.org/tv/logos/balkanika.png" group-title="За бавни мрежи",Balkanika
+http://87.120.179.187:8000/play/a04s
 #EXTINF:-1 tvg-id="bnt1.bg" tvg-logo="https://epg.cloudns.org/tv/logos/bnt1.png" group-title="За бавни мрежи",BNT 1
 http://185.97.73.187:11000/play/bnt1hd/index.m3u8
 #EXTINF:-1 tvg-id="bnt3.bg" tvg-logo="https://epg.cloudns.org/tv/logos/bnt3.png" group-title="За бавни мрежи",BNT 3 HD
@@ -427,6 +429,8 @@ http://185.97.73.187:11000/play/btv/index.m3u8
 http://213.91.179.28:8000/play/a04n
 #EXTINF:-1 tvg-id="btvcinema.bg" tvg-logo="https://epg.cloudns.org/tv/logos/btvcinema.png" group-title="За бавни мрежи",bTV Cinema HD
 http://213.91.179.28:8000/play/a04i
+#EXTINF:-1 tvg-id="btvcomedy.bg" tvg-logo="https://epg.cloudns.org/tv/logos/btvcomedy.png" group-title="За бавни мрежи",bTV Comedy
+http://87.120.179.187:8000/play/a00t
 #EXTINF:-1 tvg-id="diema.bg" tvg-logo="https://epg.cloudns.org/tv/logos/diema.png" group-title="За бавни мрежи",Diema
 http://78.108.244.134:8899/diema
 #EXTINF:-1 tvg-id="discoverychannel.bg" tvg-logo="https://epg.cloudns.org/tv/logos/discoveryscience.png" group-title="За бавни мрежи",Discovery Channel
