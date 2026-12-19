@@ -13,8 +13,6 @@ http://78.108.251.7/Nick_Jr/mono.m3u8
 http://78.108.251.7/Nickelodeon/mono.m3u8
 #EXTINF:-1 tvg-id="nicktoons.tv" tvg-logo="https://epg.cloudns.org/tv/logos/nicktoons.png" group-title="Детски предавания",NickToons
 http://78.108.251.7/NickToons/mono.m3u8
-#EXTINF:-1 tvg-id="24kitchen.bg" tvg-logo="https://epg.cloudns.org/tv/logos/24kitchen.png" group-title="Документални",24kitchen
-http://78.108.244.134:8899/24Kitchen
 #EXTINF:-1 tvg-id="animalplanet.bg" tvg-logo="https://epg.cloudns.org/tv/logos/animalplanet.png" group-title="Документални",Animal Planet
 http://213.91.179.28:8000/play/a05r
 #EXTINF:-1 tvg-id="discoverychannel.bg" tvg-logo="https://epg.cloudns.org/tv/logos/discoveryscience.png" group-title="Документални",Discovery Channel
@@ -24,9 +22,9 @@ http://213.91.179.28:8000/play/a0c1
 #EXTINF:-1 tvg-logo="https://epg.cloudns.org/tv/logos/h2.png" group-title="Документални",History2
 http://213.91.179.28:8000/play/a03r
 #EXTINF:-1 tvg-id="natgeo.bg" tvg-logo="https://epg.cloudns.org/tv/logos/natgeo.png" group-title="Документални",National Geographic
-http://78.108.244.134:8899/ngeo
+http://213.91.179.28:8000/play/a0ct
 #EXTINF:-1 tvg-id="natgeowild.bg" tvg-logo="https://epg.cloudns.org/tv/logos/natgeowild.png" group-title="Документални",National Geographic Wild
-http://78.108.244.134:8899/ngw
+http://213.91.179.28:8000/play/a0cu
 #EXTINF:-1 tvg-id="travelchannel.bg" tvg-logo="https://epg.cloudns.org/tv/logos/travelchannel.png" group-title="Документални",Travel Channel
 http://78.108.251.7/Travel_Channel_HD/mono.m3u8
 #EXTINF:-1 tvg-id="traveltv.bg" tvg-logo="https://epg.cloudns.org/tv/logos/travel.png" group-title="Документални",Travel TV
@@ -112,21 +110,19 @@ http://213.91.179.28:8000/play/a04i
 #EXTINF:-1 tvg-id="btvcomedy.bg" tvg-logo="https://epg.cloudns.org/tv/logos/btvcomedy.png" group-title="За бавни мрежи",bTV Comedy
 http://87.120.179.187:8000/play/a00t
 #EXTINF:-1 tvg-id="diema.bg" tvg-logo="https://epg.cloudns.org/tv/logos/diema.png" group-title="За бавни мрежи",Diema
-http://78.108.244.134:8899/diema
+http://213.91.179.28:8000/play/a045
 #EXTINF:-1 tvg-id="discoverychannel.bg" tvg-logo="https://epg.cloudns.org/tv/logos/discoveryscience.png" group-title="За бавни мрежи",Discovery Channel
-http://78.108.244.134:8899/discovery
+http://213.91.179.28:8000/play/a044
 #EXTINF:-1 tvg-id="fentv.bg" tvg-logo="https://epg.cloudns.org/tv/logos/fentv.png" group-title="За бавни мрежи",Fen TV
 http://213.91.179.28:8000/play/a05f
 #EXTINF:-1 tvg-id="kinonova.bg" tvg-logo="https://epg.cloudns.org/tv/logos/kinonova.png" group-title="За бавни мрежи",Kino Nova
-http://78.108.244.134:8899/kinonova
+http://213.91.179.28:8000/play/a041
 #EXTINF:-1 tvg-id="nova.bg" tvg-logo="https://epg.cloudns.org/tv/logos/novatv.png" group-title="За бавни мрежи",Nova TV
 http://185.97.73.187:11000/play/nova/index.m3u8
 #EXTINF:-1 tvg-id="planetatv.bg" tvg-logo="https://epg.cloudns.org/tv/logos/planeta.png" group-title="За бавни мрежи",Planeta HD
 http://213.91.179.28:8000/play/a03t
 #EXTINF:-1 tvg-id="fox.bg" tvg-logo="https://epg.cloudns.org/tv/logos/starchannel.png" group-title="За бавни мрежи",STAR Channel
 http://79.124.21.250:8199/play/StarHD/index.m3u8
-#EXTINF:-1 tvg-id="kino.viasat.bg" tvg-logo="https://epg.cloudns.org/tv/logos/tv1000.png" group-title="За бавни мрежи",Viasat Kino (TV1000)
-http://78.108.244.134:8899/tv1000
 #EXTINF:-1 tvg-id="diemasport.bg" tvg-logo="https://epg.cloudns.org/tv/logos/diemasport.png" group-title="Спортни канали",Diema Sport
 http://213.91.179.28:8000/play/a06q
 #EXTINF:-1 tvg-id="diemasport2.bg" tvg-logo="https://epg.cloudns.org/tv/logos/diemasport2.png" group-title="Спортни канали",Diema Sport 2
@@ -155,7 +151,5 @@ http://78.108.251.7/BNT1_HD/index.m3u8
 http://78.108.251.7/BNT3_HD/index.m3u8
 #EXTINF:-1 tvg-id="btv.bg" tvg-logo="https://epg.cloudns.org/tv/logos/btv.png" group-title="Политематични",bTV HD
 http://78.108.251.7/bTV_HD/index.m3u8
-#EXTINF:-1 tvg-id="news.nova.bg" tvg-logo="https://epg.cloudns.org/tv/logos/novanews.png" group-title="Политематични",Nova News
-http://78.108.244.134:8899/novanews
 #EXTINF:-1 tvg-id="nova.bg" tvg-logo="https://epg.cloudns.org/tv/logos/novatv.png" group-title="Политематични",Nova TV
 http://78.108.251.7/Nova_HD/index.m3u8
