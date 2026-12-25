@@ -29,6 +29,8 @@ https://d4whmvwm0rdvi.cloudfront.net/10007/99991621/hls/master.m3u8?ads.xumo_cha
 https://jmp2.uk/plu-68e9913c4a666b9054849832.m3u8
 #EXTINF:-1 tvg-id="61f33318210549000806a530" channel-id="61f33318210549000806a530" tvg-logo="https://images.pluto.tv/channels/61f33318210549000806a530/colorLogoPNG.png" group-title="Pluto TV Classics & Westerns",Classic Movie Westerns
 https://jmp2.uk/plu-61f33318210549000806a530.m3u8
+#EXTINF:-1 tvg-id="561c5b0dada51f8004c4d855" channel-id="561c5b0dada51f8004c4d855" tvg-logo="https://images.pluto.tv/channels/561c5b0dada51f8004c4d855/colorLogoPNG_1759790242932.png" group-title="Pluto TV Classics & Westerns",Classic Movies Channel
+https://jmp2.uk/plu-561c5b0dada51f8004c4d855.m3u8
 #EXTINF:-1 tvg-id="5f15e32b297f96000768f928" channel-id="5f15e32b297f96000768f928" tvg-logo="https://images.pluto.tv/channels/5f15e32b297f96000768f928/colorLogoPNG.png" group-title="Pluto TV Classics & Westerns",Classic TV Comedy
 https://jmp2.uk/plu-5f15e32b297f96000768f928.m3u8
 #EXTINF:-1 tvg-id="61325c4f982acd000723287e" channel-id="61325c4f982acd000723287e" tvg-logo="https://images.pluto.tv/channels/61325c4f982acd000723287e/colorLogoPNG.png" group-title="Pluto TV Classics & Westerns",Classic TV Crime Drama
@@ -85,8 +87,6 @@ https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8
 https://jmp2.uk/plu-5ca525b650be2571e3943c63.m3u8
 #EXTINF:-1 tvg-id="5f4d86f519358a00072b978e" channel-id="5f4d86f519358a00072b978e" tvg-logo="https://images.pluto.tv/channels/5f4d86f519358a00072b978e/colorLogoPNG.png" group-title="Pluto TV Movies",90s Throwback
 https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8
-#EXTINF:-1 tvg-id="561c5b0dada51f8004c4d855" channel-id="561c5b0dada51f8004c4d855" tvg-logo="https://images.pluto.tv/channels/561c5b0dada51f8004c4d855/colorLogoPNG_1759790242932.png" group-title="Pluto TV Movies",Classic Movies Channel
-https://jmp2.uk/plu-561c5b0dada51f8004c4d855.m3u8
 #EXTINF:-1 tvg-id="58e55b14ad8e9c364d55f717" channel-id="58e55b14ad8e9c364d55f717" tvg-logo="https://images.pluto.tv/channels/58e55b14ad8e9c364d55f717/colorLogoPNG.png" group-title="Pluto TV Movies",Flicks of Fury
 https://jmp2.uk/plu-58e55b14ad8e9c364d55f717.m3u8
 #EXTINF:-1 tvg-id="645e7828e1979c00087b75b4" channel-id="645e7828e1979c00087b75b4" tvg-logo="https://images.pluto.tv/channels/645e7828e1979c00087b75b4/colorLogoPNG.png" group-title="Pluto TV Movies",MovieSphere by Lionsgate
@@ -347,29 +347,11 @@ http://212.102.38.45/live/test_extasy_hd_hevc/playlist.m3u8
 http://88.212.7.11/live/test_leo_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://epg.it999.ru/img/3218.png" group-title="XXX",RK TV
 http://212.102.38.45/live/test_realitykings_sd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="XXX 2",Alexis Fawx
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/856204.ts
-#EXTINF:-1 group-title="XXX 2",Chloe Temple
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/856142.ts
-#EXTINF:-1 group-title="XXX 2",Cory Chase
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/856138.ts
 #EXTINF:-1 tvg-logo="http://epg.one/img2/7736.png" group-title="XXX 2",FAMILY SWAP (1)
 http://france.ottcst.org:80/3V3GRDCO7O/XDQNB2GTDN/1578482
 #EXTINF:-1 group-title="XXX 2",FAMILY SWAP (2)
 http://0b9306d9.ottolok.net/iptv/QR666WDNUZR6ED/12155/index.m3u8
-#EXTINF:-1 group-title="XXX 2",FAMILY SWAP (3)
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855786.ts
-#EXTINF:-1 group-title="XXX 2",GOTMYLF
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855782.ts
-#EXTINF:-1 group-title="XXX 2",HORNY DREAM BABEZ
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855788.ts
-#EXTINF:-1 group-title="XXX 2",Kenzie Reeves
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/856044.ts
-#EXTINF:-1 group-title="XXX 2",Lexi Luna
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/856020.ts
-#EXTINF:-1 group-title="XXX 2",MOM TEACH SEX (1)
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855763.ts
-#EXTINF:-1 group-title="XXX 2",MOM TEACH SEX (2)
+#EXTINF:-1 group-title="XXX 2",MOM TEACH SEX
 http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855971.ts
 #EXTINF:-1 group-title="XXX 2",MOM WANTS CREAMPIE
 http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855973.ts
@@ -377,72 +359,24 @@ http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855973.ts
 http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855972.ts
 #EXTINF:-1 group-title="XXX 2",MOMS TIGHT
 http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855974.ts
-#EXTINF:-1 group-title="XXX 2",MY FAMILY PIES
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855761.ts
-#EXTINF:-1 group-title="XXX 2",MY PERVY FAMILY (1)
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855760.ts
-#EXTINF:-1 group-title="XXX 2",MY PERVY FAMILY (2)
+#EXTINF:-1 group-title="XXX 2",MY PERVY FAMILY
 http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855967.ts
-#EXTINF:-1 group-title="XXX 2",PERV MOM
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855942.ts
 #EXTINF:-1 group-title="XXX 2",PRINCESS CUM
 http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855931.ts
 #EXTINF:-1 group-title="XXX 2",Reagan Foxx
 http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855919.ts
 #EXTINF:-1 tvg-logo="http://epg.one/img2/7736.png" group-title="XXX B",FAMILY SWAP
 http://france.ottcst.org:80/3V3GRDCO7O/XDQNB2GTDN/1578482
-#EXTINF:-1 group-title="XXX Pornbox",FAKE TAXI
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855776.ts
-#EXTINF:-1 group-title="XXX Pornbox",FAMILY SWAP XXX
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855786.ts
-#EXTINF:-1 group-title="XXX Pornbox",GOTMYLF
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855782.ts
-#EXTINF:-1 group-title="XXX Pornbox",HORNY DREAM BABEZ
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855788.ts
-#EXTINF:-1 group-title="XXX Pornbox",MOM TEACH SEX
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855763.ts
-#EXTINF:-1 group-title="XXX Pornbox",MY FAMILY PIES
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855761.ts
-#EXTINF:-1 group-title="XXX Pornbox",MY PERVY FAMILY
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855760.ts
-#EXTINF:-1 group-title="XXX Pornbox",MYLF
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855758.ts
-#EXTINF:-1 group-title="XXX Pornbox",NF BUSTY
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855759.ts
-#EXTINF:-1 group-title="XXX Pornbox",PUBLIC AGENT
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855745.ts
-#EXTINF:-1 group-title="XXX Pornbox",PURE MATURE
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855799.ts
 #EXTINF:-1 group-title="XXX Pornstars",Alexis Fawx
 http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/856204.ts
-#EXTINF:-1 group-title="XXX Pornstars",Candy Love
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/856149.ts
-#EXTINF:-1 group-title="XXX Pornstars",CARLA CUTE (1)
+#EXTINF:-1 group-title="XXX Pornstars",CARLA CUTE
 http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855826.ts
-#EXTINF:-1 group-title="XXX Pornstars",Carla Cute (2)
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/856147.ts
-#EXTINF:-1 group-title="XXX Pornstars",Cherie DeVille
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/856144.ts
-#EXTINF:-1 group-title="XXX Pornstars",CHESSIE RAE (1)
+#EXTINF:-1 group-title="XXX Pornstars",CHESSIE RAE
 http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855823.ts
-#EXTINF:-1 group-title="XXX Pornstars",Chessie Rae (2)
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/856143.ts
-#EXTINF:-1 group-title="XXX Pornstars",Chloe Temple
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/856142.ts
-#EXTINF:-1 group-title="XXX Pornstars",Cory Chase
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/856138.ts
 #EXTINF:-1 group-title="XXX Pornstars",DIANA DANIELS
 http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855822.ts
-#EXTINF:-1 group-title="XXX Pornstars",Kendra Lust
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/856047.ts
-#EXTINF:-1 group-title="XXX Pornstars",Kenzie Reeves
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/856044.ts
-#EXTINF:-1 group-title="XXX Pornstars",KRISS KISS (1)
+#EXTINF:-1 group-title="XXX Pornstars",KRISS KISS
 http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855819.ts
-#EXTINF:-1 group-title="XXX Pornstars",Kriss Kiss (2)
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/856039.ts
-#EXTINF:-1 group-title="XXX Pornstars",Lexi Luna
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/856020.ts
 #EXTINF:-1 group-title="XXX Pornstars",Nicole Aniston
 http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855954.ts
 #EXTINF:-1 group-title="XXX Pornstars",NOTSOAMATEUR
@@ -451,10 +385,6 @@ http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855812.ts
 http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855919.ts
 #EXTINF:-1 group-title="XXX Pornstars",TINNA ANGEL
 http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855803.ts
-#EXTINF:-1 group-title="XXX X4",Bratty Milf
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/856155.ts
-#EXTINF:-1 group-title="XXX X4",Milfed
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855988.ts
 #EXTINF:-1 group-title="XXX X4",Mom Lover
 http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855975.ts
 #EXTINF:-1 group-title="XXX X4",Mom Tight
@@ -473,10 +403,48 @@ http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855967.ts
 http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855955.ts
 #EXTINF:-1 group-title="XXX X4",Perv Mom
 http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855942.ts
-#EXTINF:-1 group-title="XXX X4",Princess Cum
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855931.ts
-#EXTINF:-1 group-title="XXX X4",Thundercock
-http://zerotv.eu:8080/live/fNymnebf/hJSGxb4csrU7/855875.ts
+#EXTINF:-1 group-title="XXX2",GOTMYLF
+http://brs16k.xyz:8080/ChrissyMARKiN24/ceazMYEhKcXE/850000
+#EXTINF:-1 group-title="XXX2",Mia Khalifa HD
+http://brs16k.xyz:8080/ChrissyMARKiN24/ceazMYEhKcXE/850160
+#EXTINF:-1 group-title="XXX2",Moms Teach Sex
+http://brs16k.xyz:8080/ChrissyMARKiN24/ceazMYEhKcXE/850155
+#EXTINF:-1 group-title="XXX2",My Pervy Family
+http://brs16k.xyz:8080/ChrissyMARKiN24/ceazMYEhKcXE/850153
+#EXTINF:-1 group-title="XXX2",MY PERVY FAMILY 2
+http://brs16k.xyz:8080/ChrissyMARKiN24/ceazMYEhKcXE/849963
+#EXTINF:-1 group-title="XXX2",MYLF HD
+http://brs16k.xyz:8080/ChrissyMARKiN24/ceazMYEhKcXE/849960
+#EXTINF:-1 group-title="XXX2",MYLF TV HD
+http://brs16k.xyz:8080/ChrissyMARKiN24/ceazMYEhKcXE/850152
+#EXTINF:-1 group-title="XXX2",PERV MOM
+http://brs16k.xyz:8080/ChrissyMARKiN24/ceazMYEhKcXE/849948
+#EXTINF:-1 group-title="XXX2",Princess Cum
+http://brs16k.xyz:8080/ChrissyMARKiN24/ceazMYEhKcXE/850114
+#EXTINF:-1 group-title="XXX2 X4",Alexis Fawx
+http://brs16k.xyz:8080/ChrissyMARKiN24/ceazMYEhKcXE/856204
+#EXTINF:-1 group-title="XXX2 X4",Molly Little
+http://brs16k.xyz:8080/ChrissyMARKiN24/ceazMYEhKcXE/855979
+#EXTINF:-1 group-title="XXX2 X4",Mom Tight
+http://brs16k.xyz:8080/ChrissyMARKiN24/ceazMYEhKcXE/855974
+#EXTINF:-1 group-title="XXX2 X4",Mom Wants Creampie
+http://brs16k.xyz:8080/ChrissyMARKiN24/ceazMYEhKcXE/855973
+#EXTINF:-1 group-title="XXX2 X4",Mom Wants To Breed
+http://brs16k.xyz:8080/ChrissyMARKiN24/ceazMYEhKcXE/855972
+#EXTINF:-1 group-title="XXX2 X4",Moms Teach Sex
+http://brs16k.xyz:8080/ChrissyMARKiN24/ceazMYEhKcXE/855971
+#EXTINF:-1 group-title="XXX2 X4",My Friends Hot Mom
+http://brs16k.xyz:8080/ChrissyMARKiN24/ceazMYEhKcXE/855968
+#EXTINF:-1 group-title="XXX2 X4",My Pervy Family
+http://brs16k.xyz:8080/ChrissyMARKiN24/ceazMYEhKcXE/855967
+#EXTINF:-1 group-title="XXX2 X4",Nicole Aniston
+http://brs16k.xyz:8080/ChrissyMARKiN24/ceazMYEhKcXE/855954
+#EXTINF:-1 group-title="XXX2 X4",Perv Mom
+http://brs16k.xyz:8080/ChrissyMARKiN24/ceazMYEhKcXE/855942
+#EXTINF:-1 group-title="XXX2 X4",Perv Nana
+http://brs16k.xyz:8080/ChrissyMARKiN24/ceazMYEhKcXE/855941
+#EXTINF:-1 group-title="XXX2 X4",Reagan Foxx
+http://brs16k.xyz:8080/ChrissyMARKiN24/ceazMYEhKcXE/855919
 #EXTINF:-1 tvg-id="cartoonnetwork.tv" tvg-logo="https://epg.cloudns.org/tv/logos/cartoonnetwork.png" group-title="Детски предавания",Cartoon Network
 http://78.108.251.7/Cartoon_Network/mono.m3u8
 #EXTINF:-1 tvg-id="cartoonito.bg" tvg-logo="https://epg.cloudns.org/tv/logos/cartoonito.png" group-title="Детски предавания",Cartoonito
