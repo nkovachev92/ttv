@@ -444,7 +444,7 @@ http://213.91.179.28:8000/play/a0by
 #EXTINF:-1 tvg-id="balkanika.bg" tvg-logo="https://epg.cloudns.org/tv/logos/balkanika.png" group-title="За бавни мрежи",Balkanika
 http://87.120.179.187:8000/play/a04s
 #EXTINF:-1 tvg-id="bnt1.bg" tvg-logo="https://epg.cloudns.org/tv/logos/bnt1.png" group-title="За бавни мрежи",BNT 1
-http://185.97.73.187:11000/play/bnt1hd/index.m3u8
+http://87.120.179.187:8000/play/a007
 #EXTINF:-1 tvg-id="bnt3.bg" tvg-logo="https://epg.cloudns.org/tv/logos/bnt3.png" group-title="За бавни мрежи",BNT 3 HD
 http://213.91.179.28:8000/play/a03x
 #EXTINF:-1 tvg-id="btv.bg" tvg-logo="https://epg.cloudns.org/tv/logos/btv.png" group-title="За бавни мрежи",bTV
