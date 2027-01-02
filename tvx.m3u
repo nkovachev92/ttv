@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://github.com/matthuisman/i.mjh.nz/raw/master/Roku/all.xml.gz,https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/gb.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/us.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/us.xml.gz"
+#EXTM3U x-tvg-url="https://is.gd/fullepg,https://github.com/matthuisman/i.mjh.nz/raw/master/Roku/all.xml.gz,https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/gb.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/us.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/us.xml.gz"
 #EXTINF:-1 tvg-id="99951377" tvg-logo="https://image.xumo.com/v1/channels/channel/99951377/168x168.png?type=color_onBlack" group-title="Movies",AMC Thrillers
 https://d3pxo1qcgzxtxs.cloudfront.net/10005/99951377/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951377&ads.xumo_streamId=99951377&ads.channelId=99951377&ads.channelName=&ads.csid=xumo_web_AMCAMCThrillers_ssai&ads._fw_coppa=0&ads._fw_content_genre=&ads.xumo_contentId=4174&ads.xumo_contentName=AMCAMCThrillers&ads.xumo_providerId=4174&ads.xumo_providerName=AMCAMCThrillers&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=:3365db6b-a275-456d-8101-c0eef6aee660&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceType=3-Connected_TV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_ifa_type=
 #EXTINF:-1 tvg-id="d6f71998860459eca1bed73db5988330" channel-id="d6f71998860459eca1bed73db5988330" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/d6f71998860459eca1bed73db5988330/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1766001381678_RokuChannel_FilmRiseFreeMovies_HUD_Logo_260x147.png" group-title="Movies",FilmRise Free Movies
@@ -43,10 +43,10 @@ https://jmp2.uk/plu-5f15e3cccf49290007053c67.m3u8
 https://jmp2.uk/plu-61325d18f5166c00081b84e0.m3u8
 #EXTINF:-1 tvg-id="6a2b0eab9465b98649cd0d2f" channel-id="6a2b0eab9465b98649cd0d2f" tvg-logo="https://images.pluto.tv/channels/6a2b0eab9465b98649cd0d2f/colorLogoPNG_1782946685197.png" group-title="Pluto TV Classics & Westerns",Diagnosis Murder
 https://jmp2.uk/plu-6a2b0eab9465b98649cd0d2f.m3u8
+#EXTINF:-1 tvg-id="5ce4475cd43850831ca91ce7" channel-id="5ce4475cd43850831ca91ce7" tvg-logo="https://images.pluto.tv/channels/5ce4475cd43850831ca91ce7/colorLogoPNG.png" group-title="Pluto TV Classics & Westerns",Doctor Who Classic
+https://jmp2.uk/plu-5ce4475cd43850831ca91ce7.m3u8
 #EXTINF:-1 tvg-id="6a2b0f2509705ebdf781231d" channel-id="6a2b0f2509705ebdf781231d" tvg-logo="https://images.pluto.tv/channels/6a2b0f2509705ebdf781231d/colorLogoPNG_1782946772357.png" group-title="Pluto TV Classics & Westerns",Dr. Quinn Medicine Woman
 https://jmp2.uk/plu-6a2b0f2509705ebdf781231d.m3u8
-#EXTINF:-1 tvg-id="64d1606b4c5ed80008e3b8b9" channel-id="64d1606b4c5ed80008e3b8b9" tvg-logo="https://images.pluto.tv/channels/64d1606b4c5ed80008e3b8b9/colorLogoPNG_1731835571308.png" group-title="Pluto TV Classics & Westerns",Dynasty
-https://jmp2.uk/plu-64d1606b4c5ed80008e3b8b9.m3u8
 #EXTINF:-1 tvg-id="60f75771dfc72a00071fd0e0" channel-id="60f75771dfc72a00071fd0e0" tvg-logo="https://images.pluto.tv/channels/60f75771dfc72a00071fd0e0/colorLogoPNG.png" group-title="Pluto TV Classics & Westerns",Gunsmoke
 https://jmp2.uk/plu-60f75771dfc72a00071fd0e0.m3u8
 #EXTINF:-1 tvg-id="5f7794162a4559000781fc12" channel-id="5f7794162a4559000781fc12" tvg-logo="https://images.pluto.tv/channels/5f7794162a4559000781fc12/colorLogoPNG_1731835352299.png" group-title="Pluto TV Classics & Westerns",Happy Days
@@ -65,6 +65,8 @@ https://jmp2.uk/plu-5f77977bd924d80007eee60c.m3u8
 https://jmp2.uk/plu-6549337183595c000815ad05.m3u8
 #EXTINF:-1 tvg-id="6197086891ddd4000739941a" channel-id="6197086891ddd4000739941a" tvg-logo="https://images.pluto.tv/channels/6197086891ddd4000739941a/colorLogoPNG_1731835750293.png" group-title="Pluto TV Classics & Westerns",Perry Mason
 https://jmp2.uk/plu-6197086891ddd4000739941a.m3u8
+#EXTINF:-1 tvg-id="5b4e94282d4ec87bdcbb87cd" channel-id="5b4e94282d4ec87bdcbb87cd" tvg-logo="https://images.pluto.tv/channels/5b4e94282d4ec87bdcbb87cd/colorLogoPNG.png" group-title="Pluto TV Classics & Westerns",Pluto TV Westerns
+https://jmp2.uk/plu-5b4e94282d4ec87bdcbb87cd.m3u8
 #EXTINF:-1 tvg-id="634f307c7a068e00072c9982" channel-id="634f307c7a068e00072c9982" tvg-logo="https://images.pluto.tv/channels/634f307c7a068e00072c9982/colorLogoPNG_1731835685335.png" group-title="Pluto TV Classics & Westerns",Rawhide
 https://jmp2.uk/plu-634f307c7a068e00072c9982.m3u8
 #EXTINF:-1 tvg-id="5d81607ab737153ea3c1c80e" channel-id="5d81607ab737153ea3c1c80e" tvg-logo="https://images.pluto.tv/channels/5d81607ab737153ea3c1c80e/colorLogoPNG.png" group-title="Pluto TV Classics & Westerns",The Addams Family
@@ -129,16 +131,12 @@ https://jmp2.uk/plu-5c6dc88fcd232425a6e0f06e.m3u8
 https://jmp2.uk/plu-5b4e69e08291147bd04a9fd7.m3u8
 #EXTINF:-1 tvg-id="673247127d5da5000817b4d6" channel-id="673247127d5da5000817b4d6" tvg-logo="https://images.pluto.tv/channels/673247127d5da5000817b4d6/colorLogoPNG_1732662634386.png" group-title="Pluto TV Movies",Pluto TV Trending Now
 https://jmp2.uk/plu-673247127d5da5000817b4d6.m3u8
-#EXTINF:-1 tvg-id="5b4e94282d4ec87bdcbb87cd" channel-id="5b4e94282d4ec87bdcbb87cd" tvg-logo="https://images.pluto.tv/channels/5b4e94282d4ec87bdcbb87cd/colorLogoPNG.png" group-title="Pluto TV Movies",Pluto TV Westerns
-https://jmp2.uk/plu-5b4e94282d4ec87bdcbb87cd.m3u8
 #EXTINF:-1 tvg-id="66c638726838ee00085ac20d" channel-id="66c638726838ee00085ac20d" tvg-logo="https://images.pluto.tv/channels/66c638726838ee00085ac20d/colorLogoPNG_1772843691075.png" group-title="Pluto TV Sci-Fi",Andromeda
 https://jmp2.uk/plu-66c638726838ee00085ac20d.m3u8
 #EXTINF:-1 tvg-id="69d7ebff029c431826bd328e" channel-id="69d7ebff029c431826bd328e" tvg-logo="https://images.pluto.tv/channels/69d7ebff029c431826bd328e/colorLogoPNG_1776982986391.png" group-title="Pluto TV Sci-Fi",Battlestar Galactica
 https://jmp2.uk/plu-69d7ebff029c431826bd328e.m3u8
 #EXTINF:-1 tvg-id="6a2b0d669465b98649cd0ba1" channel-id="6a2b0d669465b98649cd0ba1" tvg-logo="https://images.pluto.tv/channels/6a2b0d669465b98649cd0ba1/colorLogoPNG_1782946583491.png" group-title="Pluto TV Sci-Fi",Charmed
 https://jmp2.uk/plu-6a2b0d669465b98649cd0ba1.m3u8
-#EXTINF:-1 tvg-id="5ce4475cd43850831ca91ce7" channel-id="5ce4475cd43850831ca91ce7" tvg-logo="https://images.pluto.tv/channels/5ce4475cd43850831ca91ce7/colorLogoPNG.png" group-title="Pluto TV Sci-Fi",Doctor Who Classic
-https://jmp2.uk/plu-5ce4475cd43850831ca91ce7.m3u8
 #EXTINF:-1 tvg-id="6a2b0e66c2b638404f0a4ffb" channel-id="6a2b0e66c2b638404f0a4ffb" tvg-logo="https://images.pluto.tv/channels/6a2b0e66c2b638404f0a4ffb/colorLogoPNG_1782946863231.png" group-title="Pluto TV Sci-Fi",Ghost Whisperer
 https://jmp2.uk/plu-6a2b0e66c2b638404f0a4ffb.m3u8
 #EXTINF:-1 tvg-id="69d7ebb726eeec84158e28cb" channel-id="69d7ebb726eeec84158e28cb" tvg-logo="https://images.pluto.tv/channels/69d7ebb726eeec84158e28cb/colorLogoPNG_1777587473079.png" group-title="Pluto TV Sci-Fi",Pluto TV Adventure
@@ -159,8 +157,6 @@ https://jmp2.uk/plu-634dacf51d90320007fcd5fa.m3u8
 https://jmp2.uk/plu-620bfa7df72827000703ddb1.m3u8
 #EXTINF:-1 tvg-id="67352ed93a61d4000881f9fa" channel-id="67352ed93a61d4000881f9fa" tvg-logo="https://images.pluto.tv/channels/67352ed93a61d4000881f9fa/colorLogoPNG_1732662672508.png" group-title="Pluto TV Sci-Fi",The Twilight Zone
 https://jmp2.uk/plu-67352ed93a61d4000881f9fa.m3u8
-#EXTINF:-1 tvg-id="6913e381b6bf26bb6e798c13" channel-id="6913e381b6bf26bb6e798c13" tvg-logo="https://images.pluto.tv/channels/6913e381b6bf26bb6e798c13/colorLogoPNG_1767310653556.png" group-title="Pluto TV Sci-Fi",The X-Files
-https://jmp2.uk/plu-6913e381b6bf26bb6e798c13.m3u8
 #EXTINF:-1 tvg-id="65a9b20f0c7ff50008d3a3b6" channel-id="65a9b20f0c7ff50008d3a3b6" tvg-logo="https://images.pluto.tv/channels/65a9b20f0c7ff50008d3a3b6/colorLogoPNG.png" group-title="Pluto TV Sci-Fi",Universal Monsters
 https://jmp2.uk/plu-65a9b20f0c7ff50008d3a3b6.m3u8
 #EXTINF:-1 tvg-id="5f4d83e0a382c00007bc02e7" channel-id="5f4d83e0a382c00007bc02e7" tvg-logo="https://images.pluto.tv/channels/5f4d83e0a382c00007bc02e7/colorLogoPNG.png" group-title="Pluto TV Serials",Beverly Hills 90210
@@ -387,33 +383,25 @@ http://infinitavision.online:8880/live/Guille2210pere/f3avUkU9GD/791672.ts
 http://infinitavision.online:8880/live/Guille2210pere/f3avUkU9GD/791673.ts
 #EXTINF:-1 group-title="XXX Pornbox",SHAGGING MOMS
 http://infinitavision.online:8880/live/Guille2210pere/f3avUkU9GD/791677.ts
-#EXTINF:-1 group-title="XXX2",Glory Hole
-http://infinitavision.online:8880/live/Guille2210pere/f3avUkU9GD/791776.ts
+#EXTINF:-1 group-title="XXX2",Daughter Swap
+http://31.43.191.125:8080/restream/restream/158538
+#EXTINF:-1 group-title="XXX2",Fake Taxi
+http://31.43.191.125:8080/restream/restream/158543
+#EXTINF:-1 group-title="XXX2",Family Strokes
+http://31.43.191.125:8080/restream/restream/158542
 #EXTINF:-1 group-title="XXX2",Mia Khalifa
 http://infinitavision.online:8880/live/Guille2210pere/f3avUkU9GD/791781.ts
+#EXTINF:-1 group-title="XXX2",Mia Khalifa (2)
+http://31.43.191.125:8080/restream/restream/158545
 #EXTINF:-1 group-title="XXX2",My Daughter's Hot Friend
 http://infinitavision.online:8880/live/Guille2210pere/f3avUkU9GD/791782.ts
 #EXTINF:-1 group-title="XXX2",My Pervy Family
 http://infinitavision.online:8880/live/Guille2210pere/f3avUkU9GD/791783.ts
+#EXTINF:-1 group-title="XXX2",My Pervy Family (2)
+http://31.43.191.125:8080/restream/restream/158564
+#EXTINF:-1 group-title="XXX2",Naughty America
+http://31.43.191.125:8080/restream/restream/158569
 #EXTINF:-1 group-title="XXX2",Princess Cum
 http://infinitavision.online:8880/live/Guille2210pere/f3avUkU9GD/791798.ts
-#EXTINF:-1 group-title="XXX3",Cum4K
-http://31.43.191.125:8080/restream/restream/158577
-#EXTINF:-1 group-title="XXX3",Daughter Swap
-http://31.43.191.125:8080/restream/restream/158538
-#EXTINF:-1 group-title="XXX3",Fake Taxi
-http://31.43.191.125:8080/restream/restream/158543
-#EXTINF:-1 group-title="XXX3",Family Hookups
-http://31.43.191.125:8080/restream/restream/158541
-#EXTINF:-1 group-title="XXX3",Family Strokes
-http://31.43.191.125:8080/restream/restream/158542
-#EXTINF:-1 group-title="XXX3",Mia Khalifa
-http://31.43.191.125:8080/restream/restream/158545
-#EXTINF:-1 group-title="XXX3",My Pervy Family
-http://31.43.191.125:8080/restream/restream/158564
-#EXTINF:-1 group-title="XXX3",Naughty America
-http://31.43.191.125:8080/restream/restream/158569
-#EXTINF:-1 group-title="XXX3",Public Agent
+#EXTINF:-1 group-title="XXX2",Public Agent
 http://31.43.191.125:8080/restream/restream/158540
-#EXTINF:-1 group-title="XXX3",Vivid Red HD
-http://31.43.191.125:8080/restream/restream/158503
